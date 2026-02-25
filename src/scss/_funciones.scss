@@ -1,0 +1,12 @@
+@use "./variables";
+
+// Función colorear columnas tabla
+@function colorear-columnas($numero) {
+  @debug $numero;
+
+  @if $numero % 2 == 0 {
+    @return variables.$color-par-tabla;
+  } @else {
+    @return variables.$color-impar-tabla;
+  }
+}

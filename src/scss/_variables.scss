@@ -1,0 +1,38 @@
+// Variables para tabla
+$border-tabla: 1px solid black;
+$padding-tabla: 1rem;
+$color-par-tabla: #cccccc;
+$color-impar-tabla: #888888;
+
+// Variables botones
+$error: #ff0000;
+$warning: rgb(239, 241, 120);
+$accepted: rgb(55, 138, 0);
+$normal: rgb(0, 110, 255);
+$border-radius-btn: 0.4rem;
+$sombra-btn: #888;
+
+// Mapa colores botones
+$colores-btn: (
+  error: $error,
+  warning: $warning,
+  accepted: $accepted,
+  normal: $normal,
+);
+
+// Mapa colores lista estados
+$fondo-gris: rgb(189, 189, 189);
+
+$colores-texto-lista-estados: (
+    success: $accepted,
+    warning: rgb(180, 182, 97),
+    danger: $error,
+    info: rgb(122, 180, 255),
+);
+
+$colores-lista-estados: (
+    success: rgb(143, 210, 99),
+    warning: rgb(254, 255, 185),
+    danger: #ff9f9f,
+    info: rgb(203, 225, 255),
+)
